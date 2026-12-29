@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "antiview",
+  "version": "${version}",
+  "name": "AntiView",
+  "description": "Runs /roll then /is when a configured spectate indicator appears on MergeMC.",
+  "environment": "client",
+  "entrypoints": { "client": ["net.antiview.AntiView"] },
+  "mixins": ["antiview.mixins.json"],
+  "depends": { "fabricloader": ">=0.19.3", "minecraft": "1.21.11", "java": ">=21" }
+}
